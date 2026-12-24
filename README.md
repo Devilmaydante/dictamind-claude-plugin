@@ -24,10 +24,6 @@ During sign-in you choose what Claude can read: one brain, or all your brains. C
 - The Dictamind app for iPhone (Apple Watch optional): https://apps.apple.com/app/id6849642985
 - A Dictamind account (free plan: 1 brain and 30 notes per month).
 
-## Install
-
-Add Dictamind from the Claude plugin directory, then sign in to Dictamind when Claude asks.
-
 ## Links
 
 - Website: https://dictamind.fr/en/
