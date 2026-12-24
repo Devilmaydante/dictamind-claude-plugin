@@ -1,0 +1,15 @@
+{
+  "name": "dictamind",
+  "owner": {
+    "name": "Dictamind",
+    "email": "contact@dictamind.fr"
+  },
+  "plugins": [
+    {
+      "name": "dictamind",
+      "source": "./",
+      "description": "Search, summarise and add to your Dictamind voice notes (Apple Watch and iPhone)."
+    }
+  ],
+  "description": "Dictamind for Claude: your Apple Watch and iPhone voice notes, searchable by Claude."
+}

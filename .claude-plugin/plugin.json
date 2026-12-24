@@ -1,0 +1,24 @@
+{
+  "name": "dictamind",
+  "displayName": "Dictamind",
+  "version": "1.0.0",
+  "description": "Search, summarise and add to the voice notes you capture on Apple Watch and iPhone with Dictamind, filed into separate brains.",
+  "author": {
+    "name": "Dictamind",
+    "email": "contact@dictamind.fr",
+    "url": "https://dictamind.fr/en/"
+  },
+  "homepage": "https://dictamind.fr/en/",
+  "repository": "https://github.com/Devilmaydante/dictamind-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "voice notes",
+    "notes",
+    "memory",
+    "second brain",
+    "apple watch",
+    "dictation"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://dictamind.fr/en/privacy/"
+}

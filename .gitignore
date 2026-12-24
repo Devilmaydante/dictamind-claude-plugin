@@ -1,0 +1,11 @@
+# Garde-fous : rien de local ni de secret dans ce dépôt public
+.env
+.env.*
+*.pem
+*.key
+*.p8
+.DS_Store
+*.log
+.vscode/
+CLAUDE.md
+AGENTS.md

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dictamind": {
+      "type": "http",
+      "url": "https://mcp.dictamind.fr"
+    }
+  }
+}
